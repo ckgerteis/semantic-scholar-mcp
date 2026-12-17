@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22336887.svg)](https://doi.org/10.5281/zenodo.22336887)
 
+> **Retired.** This repository is no longer developed, and is archived read-only.
+> Its tools, under the same names and with the fixes made since v2.2.0, are in
+> [bibliograph-mcp](https://github.com/ckgerteis/bibliograph-mcp), one server for the
+> whole family. To load this source alone there, pass `--only semantic_scholar` (or set
+> `BIBLIOGRAPH_ONLY=semantic_scholar`). Releases up to v2.2.0 stay published and citable at
+> their Zenodo DOIs; cite the release you actually used.
+
 MCP stdio server for the Semantic Scholar Academic Graph API.
 
 Data via Semantic Scholar, Allen Institute for AI.
